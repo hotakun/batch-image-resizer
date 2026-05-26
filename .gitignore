@@ -1,0 +1,23 @@
+# Build output
+dist/
+build/
+installer/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Temp
+*.tmp
+*.tmp_resize
